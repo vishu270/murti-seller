@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spiritual Arts - God Murti Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+      font-family: Arial, sans-serif;
+    }
+
+    /* HERO */
+    .hero img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 25px;
+    }
+
+    /* PRODUCT CARDS */
+    .card {
+      border-radius: 25px;
+      overflow: hidden;
+      transition: 0.3s ease;
+      border: none;
+    }
+
+    .card img {
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    }
+
+    /* SOCIAL BUTTONS */
+    .social-btn {
+      border-radius: 30px;
+      font-weight: 500;
+      padding: 12px;
+      transition: 0.3s ease;
+    }
+
+    .social-btn:hover {
+      transform: scale(1.05);
+    }
+
+    /* FOOTER */
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      background: #212529;
+      color: white;
+      text-align: center;
+    }
+
+    /* TABLET FIX */
+    @media (max-width: 991px) {
+      .container {
+        max-width: 90%;
+      }
+
+      .hero img {
+        height: 350px;
+      }
+    }
+
+    /* MOBILE FIX */
+    @media (max-width: 576px) {
+      .hero img {
+        height: 250px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Spiritual Arts</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#products">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-4">
+
+  <!-- HERO -->
+  <div class="hero mb-4">
+    <img src="https://media.assettype.com/sentinelassam-english%2F2024-09-06%2Fkde2h65l%2FGanesh%20Chaturthi.webp" alt="Ganesh Murti">
+  </div>
+
+  <div class="text-center mb-4">
+    <h1 class="fw-bold text-danger">Spiritual Arts</h1>
+    <p class="text-muted">Premium Ganesh & All God Murti Collection</p>
+  </div>
+
+  <!-- PRODUCTS -->
+  <h3 id="products" class="text-center mb-4">Our Murti Collection</h3>
+
+  <div class="row g-4">
+
+    <div class="col-md-4 col-sm-6">
+      <div class="card shadow">
+        <img src="ganeshji.jpeg" class="card-img-top" alt="Ganesh Murti">
+        <div class="card-body text-center">
+          <h5 class="card-title">Ganesh Murti</h5>
+          <p class="card-text">Beautiful handcrafted Ganpati idol.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-sm-6">
+      <div class="card shadow">
+        <img src="ganesh2.jpeg" class="card-img-top" alt="Ganesh Murti">
+        <div class="card-body text-center">
+          <h5 class="card-title">Ganesh Murti</h5>
+          <p class="card-text">Beautiful handcrafted Ganpati idol.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-sm-6">
+      <div class="card shadow">
+        <img src="https://rukminim2.flixcart.com/image/480/640/klb78nk0/showpiece-figurine/t/y/e/skc056-sri-krishna-culture-original-imagygpfh4yghmrz.jpeg?q=90" class="card-img-top" alt="Krishna Murti">
+        <div class="card-body text-center">
+          <h5 class="card-title">Krishna Murti</h5>
+          <p class="card-text">Divine Radha Krishna murti collection.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-sm-6">
+      <div class="card shadow">
+        <img src="Durgamaa.jpeg" class="card-img-top" alt="Durga Maa">
+        <div class="card-body text-center">
+          <h5 class="card-title">Durga Maa</h5>
+          <p class="card-text">Beautiful Durga Maa idol collection.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CONTACT -->
+  <div id="contact" class="mt-5 text-center">
+
+    <h3 class="mb-4">Connect With Us</h3>
+
+    <!-- Phone -->
+    <a href="tel:+917039296163"
+       class="btn btn-outline-success w-100 mb-3 social-btn">
+       📞 Call Us: +91 70392 96163
+    </a>
+
+    <!-- Map -->
+    <a href="https://maps.app.goo.gl/FQckquqdLPh7U5BK9?g_st=aw" target="_blank"
+       class="btn btn-outline-primary w-100 mb-3 social-btn">
+       📍 View Location on Google Maps
+    </a>
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/spiritual._.arts?igsh=MTd3aXYyZm5vZjhvNA==" target="_blank"
+       class="btn btn-outline-danger w-100 mb-3 social-btn">
+       📸 Follow on Instagram
+    </a>
+
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/share/1bHT1SMAac/" target="_blank"
+       class="btn btn-outline-primary w-100 mb-3 social-btn">
+       👍 Follow on Facebook
+    </a>
+
+    <!-- YouTube -->
+    <a href="https://youtube.com/@spiritualartss?si=pMzu7r4sCyzofifY" target="_blank"
+       class="btn btn-outline-dark w-100 social-btn">
+       ▶ Subscribe on YouTube
+    </a>
+
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Spiritual Arts | All Rights Reserved
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
